@@ -1,0 +1,53 @@
+/* ==========================================================================
+   IRANYekanX — Persian webfont (designer: Moslem Ebrahimi, fontiran.com)
+   --------------------------------------------------------------------------
+   IRANYekanX is a PROPRIETARY font. It is NOT included in this project.
+   Font files may be placed on a server / inside website source only with a
+   valid web licence bought at https://fontiran.com/fonts/iranyekan
+   (tier: "وب‌سایت یا نرم‌افزار شخصی ۱ کاربر" or higher).
+
+   HOW TO ACTIVATE (5 steps)
+   1. Buy and download IRANYekanX from fontiran.com. Pick a package that has
+      the weights Regular 400, Medium 500 and Bold 700 (the "حرفه‌ای" / Pro
+      package has all weights; "اقتصادی" / Eco has only 400 and 700).
+   2. Copy the three web-font files into public/fonts/iranyekanx/ with these
+      exact names, or change the url() values below:
+         IRANYekanX-Regular.woff2   (weight 400)
+         IRANYekanX-Medium.woff2    (weight 500)
+         IRANYekanX-Bold.woff2      (weight 700)
+   3. Copy FontLicense.txt from the package into public/fonts/iranyekanx/ and
+      write your 6-digit licence code in it.
+   4. Replace (.....) below with your 6-digit licence code.
+   5. In public/index.html, uncomment the iranyekanx.css <link> and the
+      <meta name="fontiran.com:license" content="......"> tag (your code).
+   The site already asks for 'IRANYekanX' first in --font-fa and falls back to
+   Vazirmatn (OFL) until this file is loaded.
+   ========================================================================== */
+/*
+IRAN Sans-serif fonts are considered a proprietary software. To gain information about the laws regarding the use of these fonts, please visit www.fontiran.com
+--------------------------------------------------------------------------------------
+This set of fonts are used in this project under the license: (.....)
+--------------------------------------------------------------------------------------
+*/
+
+@font-face {
+  font-family: 'IRANYekanX';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./iranyekanx/IRANYekanX-Regular.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./iranyekanx/IRANYekanX-Medium.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'IRANYekanX';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./iranyekanx/IRANYekanX-Bold.woff2) format('woff2');
+}

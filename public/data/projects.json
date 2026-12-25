@@ -1,0 +1,44 @@
+{
+  "schema": {
+    "fields": ["title", "summary", "stack", "repo", "status", "year"],
+    "status": ["queued", "active", "archived"]
+  },
+  "items": [
+    {
+      "id": "prj-01",
+      "title": { "fa": "", "en": "" },
+      "summary": { "fa": "این جایگاه برای پروژهٔ بعدی آماده است.", "en": "This slot is ready for the next project." },
+      "stack": [],
+      "repo": "",
+      "status": "queued",
+      "year": ""
+    },
+    {
+      "id": "prj-02",
+      "title": { "fa": "", "en": "" },
+      "summary": { "fa": "عنوان، خلاصه، پشتهٔ فناوری و لینک مخزن را در data/projects.json ثبت کن.", "en": "Add a title, summary, stack and repository link in data/projects.json." },
+      "stack": [],
+      "repo": "",
+      "status": "queued",
+      "year": ""
+    },
+    {
+      "id": "prj-03",
+      "title": { "fa": "", "en": "" },
+      "summary": { "fa": "پروژه‌های پژوهشی و آزمایشی اینجا نمایش داده می‌شوند.", "en": "Research and experimental projects will appear here." },
+      "stack": [],
+      "repo": "",
+      "status": "queued",
+      "year": ""
+    },
+    {
+      "id": "prj-04",
+      "title": { "fa": "", "en": "" },
+      "summary": { "fa": "چیدمان کارت‌ها با افزودن پروژه تغییر نمی‌کند.", "en": "The card layout stays intact as projects are added." },
+      "stack": [],
+      "repo": "",
+      "status": "queued",
+      "year": ""
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "rapeythvan-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual personal archive and research studio of Yeganeh Mousavian (Rapeythvan).",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

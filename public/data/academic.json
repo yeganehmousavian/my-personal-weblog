@@ -1,0 +1,120 @@
+{
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": { "fa": "رکورد افتخارات — جایگاه ۱", "en": "Honors Record — Slot 1" },
+      "org": { "fa": "در انتظار ثبت", "en": "Awaiting entry" },
+      "year": "—",
+      "domain": { "fa": "عمومی", "en": "General" },
+      "status": "queued",
+      "proof": { "type": "pdf", "url": "" },
+      "note": {
+        "fa": "این کارت برای نخستین دستاورد تو رزرو شده است. فایل data/academic.json را ویرایش کن.",
+        "en": "Reserved for your first achievement. Edit data/academic.json to fill it."
+      }
+    },
+    {
+      "id": "ach-2",
+      "title": { "fa": "مسابقات و المپیادهای علمی", "en": "Academic Contests & Olympiads" },
+      "org": { "fa": "در انتظار ثبت", "en": "Awaiting entry" },
+      "year": "—",
+      "domain": { "fa": "الگوریتم", "en": "Algorithms" },
+      "status": "queued",
+      "proof": { "type": "pdf", "url": "" },
+      "note": {
+        "fa": "رتبه، سال و لینک مدرک را اینجا ثبت کن.",
+        "en": "Record the rank, year and certificate link here."
+      }
+    },
+    {
+      "id": "ach-3",
+      "title": { "fa": "پروژهٔ پژوهشی مستقل", "en": "Independent Research Project" },
+      "org": { "fa": "در انتظار ثبت", "en": "Awaiting entry" },
+      "year": "—",
+      "domain": { "fa": "پژوهش", "en": "Research" },
+      "status": "queued",
+      "proof": { "type": "doi", "url": "" },
+      "note": {
+        "fa": "عنوان، خروجی و شناسهٔ DOI یا لینک انتشار را اضافه کن.",
+        "en": "Add the title, output and DOI or publication link."
+      }
+    },
+    {
+      "id": "ach-04",
+      "title": { "fa": "گواهی‌نامه یا دورهٔ تخصصی", "en": "Certificate / Specialized Course" },
+      "org": { "fa": "در انتظار ثبت", "en": "Awaiting entry" },
+      "year": "—",
+      "domain": { "fa": "علوم کامپیوتر", "en": "Computer Science" },
+      "status": "queued",
+      "proof": { "type": "pdf", "url": "" },
+      "note": {
+        "fa": "نام دوره، مؤسسه و فایل گواهی را ثبت کن.",
+        "en": "Record the course name, institution and certificate file."
+      }
+    }
+  ],
+  "skills": [
+    { "id": "sk-01", "name": { "fa": "تفکر الگوریتمی", "en": "Algorithmic Thinking" }, "domain": { "fa": "بنیادین", "en": "Foundations" }, "level": 4, "status": "core", "note": { "fa": "تحلیل مسئله و طراحی راه‌حل گام‌به‌گام", "en": "Problem analysis and step-by-step solution design" } },
+    { "id": "sk-02", "name": { "fa": "پایتون", "en": "Python" }, "domain": { "fa": "برنامه‌نویسی", "en": "Programming" }, "level": 4, "status": "core", "note": { "fa": "اسکریپت‌نویسی، تحلیل داده و پروژه‌های دانشگاهی", "en": "Scripting, data analysis and coursework projects" } },
+    { "id": "sk-03", "name": { "fa": "C++", "en": "C++" }, "domain": { "fa": "برنامه‌نویسی", "en": "Programming" }, "level": 3, "status": "core", "note": { "fa": "ساختمان داده و الگوریتم‌های کارآمد", "en": "Data structures and efficient algorithms" } },
+    { "id": "sk-04", "name": { "fa": "هوش مصنوعی", "en": "AI" }, "domain": { "fa": "سامانه‌های هوشمند", "en": "Intelligent Systems" }, "level": 3, "status": "active", "note": { "fa": "مبانی یادگیری ماشین و عامل‌های هوشمند", "en": "Fundamentals of machine learning and intelligent agents" } },
+    { "id": "sk-05", "name": { "fa": "ریاضیات گسسته", "en": "Discrete Mathematics" }, "domain": { "fa": "بنیادین", "en": "Foundations" }, "level": 3, "status": "active", "note": { "fa": "منطق، مجموعه‌ها، گراف‌ها و شمارش", "en": "Logic, sets, graphs and counting" } },
+    { "id": "sk-06", "name": { "fa": "ساختمان داده و الگوریتم", "en": "Data Structures & Algorithms" }, "domain": { "fa": "علوم کامپیوتر", "en": "Computer Science" }, "level": 3, "status": "active", "note": { "fa": "تحلیل پیچیدگی و پیاده‌سازی ساختارها", "en": "Complexity analysis and structure implementation" } },
+    { "id": "sk-07", "name": { "fa": "تحلیل فیلم و رسانه", "en": "Film & Media Analysis" }, "domain": { "fa": "علوم انسانی", "en": "Humanities" }, "level": 3, "status": "active", "note": { "fa": "خوانش روایت، سبک و مضمون", "en": "Reading narrative, style and theme" } },
+    { "id": "sk-08", "name": { "fa": "پژوهش و نگارش فنی", "en": "Research & Technical Writing" }, "domain": { "fa": "پژوهش", "en": "Research" }, "level": 2, "status": "learning", "note": { "fa": "یادداشت‌برداری، خلاصه‌سازی و طرح مقاله", "en": "Note-taking, synthesis and paper outlining" } }
+  ],
+  "papers": [
+    {
+      "id": "pap-01",
+      "title": { "fa": "ساختار روایت و الگوریتم‌های بازگشتی", "en": "Narrative Structure and Recursive Algorithms" },
+      "year": "2026",
+      "venue": { "fa": "یادداشت پژوهشی", "en": "Research note" },
+      "status": "in-prep",
+      "domain": { "fa": "میان‌رشته‌ای: ادبیات و علوم کامپیوتر", "en": "Interdisciplinary: Literature × CS" },
+      "abstract": {
+        "fa": "این مقاله بررسی می‌کند که چگونه ساختارهای بازگشتی در الگوریتم‌ها می‌توانند الگویی برای تحلیل روایت‌های غیرخطی باشند. با مقایسهٔ پرش‌های زمانی در روایت ادبی و فراخوانی‌های بازگشتی، معیاری برای سنجش انسجام روایت پیشنهاد می‌شود.",
+        "en": "This paper examines how recursive structures in algorithms can serve as a model for analysing non-linear narratives. By comparing temporal jumps in literary narrative with recursive calls, it proposes a measure for narrative coherence."
+      },
+      "doi": "",
+      "pdf": ""
+    },
+    {
+      "id": "pap-02",
+      "title": { "fa": "عامل‌های هوشمند و تصمیم‌گیری الگوریتمی", "en": "Intelligent Agents and Algorithmic Decision-Making" },
+      "year": "2026",
+      "venue": { "fa": "در دست برنامه‌ریزی", "en": "Planned" },
+      "status": "planned",
+      "domain": { "fa": "هوش مصنوعی", "en": "Artificial Intelligence" },
+      "abstract": {
+        "fa": "مروری بر شیوه‌های تصمیم‌گیری عامل‌های هوشمند و پرسش‌های اخلاقی دربارهٔ واگذاری تصمیم به سامانه‌های خودکار.",
+        "en": "A review of decision-making in intelligent agents and the ethical questions raised by delegating decisions to autonomous systems."
+      },
+      "doi": "",
+      "pdf": ""
+    },
+    {
+      "id": "pap-03",
+      "title": { "fa": "آگاهی مصنوعی: مروری فلسفی", "en": "Artificial Consciousness: A Philosophical Review" },
+      "year": "2026",
+      "venue": { "fa": "در دست برنامه‌ریزی", "en": "Planned" },
+      "status": "planned",
+      "domain": { "fa": "فلسفهٔ ذهن و هوش مصنوعی", "en": "Philosophy of Mind & AI" },
+      "abstract": {
+        "fa": "بررسی دیدگاه‌های اصلی دربارهٔ آگاهی ماشینی، از آزمایش اتاق چینی تا نظریه‌های کارکردگرایانه، و جمع‌بندی شکاف میان رفتار هوشمند و فهم.",
+        "en": "A survey of the main positions on machine consciousness, from the Chinese Room to functionalist theories, summarising the gap between intelligent behaviour and understanding."
+      },
+      "doi": "",
+      "pdf": ""
+    }
+  ],
+  "coursework": [
+    { "id": "crs-01", "title": { "fa": "ساختمان داده و الگوریتم", "en": "Data Structures & Algorithms" }, "term": { "fa": "نیم‌سال ۲", "en": "Term 2" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "done" },
+    { "id": "crs-02", "title": { "fa": "ریاضیات گسسته", "en": "Discrete Mathematics" }, "term": { "fa": "نیم‌سال ۱", "en": "Term 1" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "done" },
+    { "id": "crs-03", "title": { "fa": "ریاضی عمومی ۱", "en": "Calculus I" }, "term": { "fa": "نیم‌سال ۱", "en": "Term 1" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "done" },
+    { "id": "crs-04", "title": { "fa": "برنامه‌نویسی پیشرفته (C++)", "en": "Advanced Programming (C++)" }, "term": { "fa": "نیم‌سال ۲", "en": "Term 2" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "done" },
+    { "id": "crs-05", "title": { "fa": "جبر خطی", "en": "Linear Algebra" }, "term": { "fa": "نیم‌سال ۳", "en": "Term 3" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "in-progress" },
+    { "id": "crs-06", "title": { "fa": "هوش مصنوعی", "en": "Artificial Intelligence" }, "term": { "fa": "نیم‌سال ۳", "en": "Term 3" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "in-progress" },
+    { "id": "crs-07", "title": { "fa": "انگلیسی تخصصی", "en": "Technical English" }, "term": { "fa": "نیم‌سال ۳", "en": "Term 3" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "in-progress" },
+    { "id": "crs-08", "title": { "fa": "نظریهٔ محاسبات", "en": "Theory of Computation" }, "term": { "fa": "نیم‌سال ۴", "en": "Term 4" }, "institution": { "fa": "کارشناسی علوم کامپیوتر", "en": "B.Sc. Computer Science" }, "grade": "—", "status": "planned" }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "brand": "Rapeythvan",
+  "archiveId": "RPT-1385",
+  "name": {
+    "fa": "یگانه موسویان",
+    "en": "Yeganeh Mousavian"
+  },
+  "nameLatin": "YEGANEH MOUSAVIAN",
+  "born": {
+    "fa": "2006 — 1385",
+    "en": "2006 — 1385 SH"
+  },
+  "headline": {
+    "fa": "دانشجوی علوم کامپیوتر · پژوهش میان‌رشته‌ای",
+    "en": "Computer Science Student · Interdisciplinary Research"
+  },
+  "bio": {
+    "fa": "یگانه موسویان، متولد ۱۳۸۵، دانشجوی علوم کامپیوتر با تمرکز بر پژوهش‌های میان‌رشته‌ای است. این آرشیو محل نگه‌داری یادداشت‌ها، مقالات، پروژه‌ها و تحلیل‌های اوست؛ جایی که ادبیات، فلسفه، تاریخ و برنامه‌نویسی به هم وصل می‌شوند و هر یادداشت می‌تواند به یک مقاله تبدیل شود.",
+    "en": "Yeganeh Mousavian, born 2006 (1385 SH), is a computer science student focused on interdisciplinary research. This archive holds her notes, papers, projects and critiques — a place where literature, philosophy, history and programming connect, and where any note can grow into a paper."
+  },
+  "skillTags": [
+    { "fa": "تفکر الگوریتمی", "en": "Algorithmic Thinking" },
+    { "fa": "پایتون", "en": "Python" },
+    { "fa": "C++", "en": "C++" },
+    { "fa": "هوش مصنوعی", "en": "AI" }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@yeganehmousavian",
+      "url": "https://github.com/yeganehmousavian",
+      "enabled": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "/in/yeganeh-mousavian-841521379",
+      "url": "https://www.linkedin.com/in/yeganeh-mousavian-841521379/",
+      "enabled": true
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "handle": "@Rapeythvan",
+      "url": "https://t.me/Rapeythvan",
+      "enabled": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "yeganehmousavian6@gmail.com",
+      "url": "mailto:yeganehmousavian6@gmail.com",
+      "enabled": true
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "",
+      "url": "",
+      "enabled": false
+    }
+  ]
+}

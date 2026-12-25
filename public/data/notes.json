@@ -1,0 +1,200 @@
+[
+  {
+    "id": "lit-01",
+    "collection": "literary",
+    "maturity": "seedling",
+    "status": "published",
+    "created": "2026-11-02",
+    "title": { "fa": "روایت غیرخطی و حافظه", "en": "Non-linear Narrative and Memory" },
+    "summary": {
+      "fa": "چرا روایت‌های غیرخطی بیشتر شبیه حافظهٔ انسان‌اند تا خط زمان؟",
+      "en": "Why do non-linear narratives feel closer to human memory than to a timeline?"
+    },
+    "body": {
+      "fa": "خط زمان مستقیم است، اما حافظه این‌گونه کار نمی‌کند؛ ما گذشته را در تکه‌ها، با پرش و تکرار به یاد می‌آوریم. فیلم «ورود» از همین ساختار استفاده می‌کند تا تجربهٔ زمان را از تماشاگر بگیرد. پرسش من این است: آیا می‌توان الگوریتمی برای تحلیل این پرش‌ها و اندازه‌گیری انسجام روایت نوشت؟",
+      "en": "A timeline is linear, but memory is not. We recall the past in fragments, with jumps and repetitions. Arrival uses this structure to take the experience of time away from the viewer. My question: can we write an algorithm that analyses these jumps and measures narrative coherence?"
+    },
+    "tags": ["narrative", "memory", "structure"],
+    "links": ["crit-arrival"]
+  },
+  {
+    "id": "lit-02",
+    "collection": "literary",
+    "maturity": "seed",
+    "status": "published",
+    "created": "2026-10-18",
+    "title": { "fa": "شعر و الگوریتم: تکرار به‌مثابه ساختار", "en": "Poetry and Algorithms: Repetition as Structure" },
+    "summary": {
+      "fa": "وزن شعر و حلقه‌های تکرار در برنامه‌نویسی یک کار می‌کنند: انتظار می‌سازند.",
+      "en": "Metre in poetry and loops in code do one job: they build expectation."
+    },
+    "body": {
+      "fa": "در شعر، تکرار واژه و وزن، گوش خواننده را برای قدم بعدی آماده می‌کند. در برنامه‌نویسی هم حلقه‌ها همین کار را با منطق برنامه می‌کنند. تفاوت در این است که شاعر از تکرار برای شکستن انتظار استفاده می‌کند و برنامه‌نویس برای تثبیت آن. این تقابل می‌تواند موضوع یک مقالهٔ کوتاه باشد.",
+      "en": "In poetry, repetition and metre prepare the reader's ear for the next step. In programming, loops do the same for program logic. The difference: a poet breaks expectation with repetition, while a programmer reinforces it. This tension could become a short paper."
+    },
+    "tags": ["poetry", "repetition", "pattern"],
+    "links": ["crit-geb"]
+  },
+  {
+    "id": "phil-01",
+    "collection": "philosophy",
+    "maturity": "evergreen",
+    "status": "published",
+    "created": "2026-09-27",
+    "title": { "fa": "اتاق چینی و حدود فهم ماشین", "en": "The Chinese Room and the Limits of Machine Understanding" },
+    "summary": {
+      "fa": "آیا اجرای درست یک برنامه به معنای فهمیدن است؟",
+      "en": "Does running a program correctly mean understanding?"
+    },
+    "body": {
+      "fa": "آزمایش فکری «اتاق چینی» سیرل نشان می‌دهد که دنبال‌کردن قواعد، بدون فهم معنا ممکن است. اگر ماشینی بتواند گفت‌وگو را بی‌نقص انجام دهد، آیا فهمیده است یا فقط قواعد را اجرا می‌کند؟ به نظر من این پرسش با بزرگ‌ترشدن مدل‌های زبانی تیزتر می‌شود، نه منقضی. تمایز میان «رفتار هوشمند» و «فهم» هنوز مهم‌ترین شکاف در فلسفهٔ هوش مصنوعی است.",
+      "en": "Searle's Chinese Room shows that rule-following can happen without understanding meaning. If a machine holds a flawless conversation, does it understand or just execute rules? I think large language models make this question sharper, not obsolete. The gap between intelligent behaviour and understanding is still the central fault line in the philosophy of AI."
+    },
+    "tags": ["mind", "ai", "searle"],
+    "links": ["crit-exmachina", "crit-geb"]
+  },
+  {
+    "id": "phil-02",
+    "collection": "philosophy",
+    "maturity": "seed",
+    "status": "published",
+    "created": "2026-11-09",
+    "title": { "fa": "هویت در عصر داده", "en": "Identity in the Age of Data" },
+    "summary": {
+      "fa": "وقتی رفتار ما به داده تبدیل می‌شود، «من» چه می‌شود؟",
+      "en": "When our behaviour becomes data, what happens to the self?"
+    },
+    "body": {
+      "fa": "ما هر روز ردپایی از خود می‌گذاریم: جست‌وجوها، مکان، کلیک‌ها. این ردپاها تصویری از ما می‌سازند که ممکن است با تصویر خودمان از خویش فرق داشته باشد. پرسش این است که اگر هویت را مجموعه‌ای از داده‌ها بدانیم، کدام بخش از آن واقعاً به ما تعلق دارد؟",
+      "en": "Every day we leave traces: searches, locations, clicks. These traces build a picture of us that may not match our own self-image. If identity is a dataset, which part of it truly belongs to us?"
+    },
+    "tags": ["identity", "data", "ethics"],
+    "links": ["crit-br2049"]
+  },
+  {
+    "id": "insp-01",
+    "collection": "inspiration",
+    "maturity": "seed",
+    "status": "published",
+    "created": "2026-08-30",
+    "title": { "fa": "یادگیری به‌مثابه جست‌وجو", "en": "Learning as Search" },
+    "summary": {
+      "fa": "یاد گرفتن، بیشتر شبیه کاویدن یک فضای بزرگ است تا پر کردن یک لیست.",
+      "en": "Learning looks more like exploring a large space than filling a list."
+    },
+    "body": {
+      "fa": "وقتی موضوع تازه‌ای را شروع می‌کنم، اول نقشهٔ کلی را می‌کشم و بعد دنبال شکاف‌ها می‌گردم. این روش مثل جست‌وجو در یک گراف است: هر گره یک سؤال است و هر یال یک سرنخ. یادداشت‌برداری خوب یعنی ثبت همین مسیر، نه فقط نتیجه.",
+      "en": "When I start a new topic, I draw the map first and then look for gaps. This works like searching a graph: each node is a question, each edge a clue. Good note-taking records the path, not only the result."
+    },
+    "tags": ["learning", "method", "search"],
+    "links": ["crit-obsidian"]
+  },
+  {
+    "id": "insp-02",
+    "collection": "inspiration",
+    "maturity": "seed",
+    "status": "draft",
+    "created": "2026-12-04",
+    "title": { "fa": "پایداری در برابر هیجان", "en": "Consistency Over Intensity" },
+    "summary": {
+      "fa": "یک ساعت هر روز بهتر از ده ساعت در یک روز است.",
+      "en": "One hour every day beats ten hours in one day."
+    },
+    "body": {
+      "fa": "انگیزه می‌آید و می‌رود، اما برنامهٔ کوچک روزانه می‌ماند. برای من یادداشت‌نویسی کوتاه هر شب بیشتر از مطالعهٔ فشردهٔ آخر هفته جواب داده است. این یادداشت هنوز کامل نیست؛ می‌خواهم بعداً به عادت‌سازی و پژوهش وصلش کنم.",
+      "en": "Motivation comes and goes, but a small daily routine stays. A short note every night has worked better for me than a heavy weekend session. This note is still unfinished; later I want to connect it to habit research."
+    },
+    "tags": ["habits", "persistence", "method"],
+    "links": []
+  },
+  {
+    "id": "hist-01",
+    "collection": "history",
+    "maturity": "seedling",
+    "status": "published",
+    "created": "2026-10-05",
+    "title": { "fa": "از چرتکه تا ماشین تورینگ", "en": "From the Abacus to the Turing Machine" },
+    "summary": {
+      "fa": "تاریخ محاسبه، تاریخ بیرون‌سپردن حافظه به ابزار است.",
+      "en": "The history of computing is the history of handing memory to tools."
+    },
+    "body": {
+      "fa": "چرتکه، ماشین حساب مکانیکی، کارت‌های پانچ و در نهایت ماشین تورینگ؛ هر مرحله بخشی از تفکر را از انسان گرفت و به ابزار سپرد. نکتهٔ جالب برای من این است که هر ابزار جدید، پرسش‌های تازه‌ای دربارهٔ معنای «فکر کردن» ساخته است.",
+      "en": "Abacus, mechanical calculator, punch cards and finally the Turing machine: each step moved part of thinking from the human to the tool. What interests me is that every new tool raised fresh questions about what thinking means."
+    },
+    "tags": ["computing", "history", "turing"],
+    "links": []
+  },
+  {
+    "id": "hist-02",
+    "collection": "history",
+    "maturity": "seed",
+    "status": "published",
+    "created": "2026-09-12",
+    "title": { "fa": "ریشه‌های رمزنگاری", "en": "The Roots of Cryptography" },
+    "summary": {
+      "fa": "پنهان‌کردن پیام پیش از اختراع رایانه هم یک مسئلهٔ ریاضی بوده است.",
+      "en": "Hiding a message was a mathematical problem long before computers."
+    },
+    "body": {
+      "fa": "از رمز سزار تا ماشین انیگما، هر روش رمزنگاری با یک حمله شکسته شده است. این چرخهٔ «ساخت و شکستن» نشان می‌دهد که امنیت یک وضعیت نیست، یک فرایند است. برای پژوهش آینده‌ام می‌خواهم روی رمزنگاری پساکوانتومی تمرکز کنم.",
+      "en": "From Caesar's cipher to Enigma, every encryption method has been broken by an attack. This build-and-break cycle shows that security is a process, not a state. For future research I want to focus on post-quantum cryptography."
+    },
+    "tags": ["cryptography", "history", "secrecy"],
+    "links": []
+  },
+  {
+    "id": "prog-01",
+    "collection": "programming",
+    "maturity": "seedling",
+    "status": "published",
+    "created": "2026-10-22",
+    "title": { "fa": "پیچیدگی الگوریتمی: یادداشت‌های پراکنده", "en": "Algorithmic Complexity: Scattered Notes" },
+    "summary": {
+      "fa": "چرا مرتبهٔ رشد مهم‌تر از سرعت یک ماشین خاص است.",
+      "en": "Why the order of growth matters more than the speed of one machine."
+    },
+    "body": {
+      "fa": "وقتی n بزرگ می‌شود، ضریب‌ها اهمیتشان را از دست می‌دهند و فقط مرتبهٔ رشد می‌ماند. یاد گرفتن O بزرگ برای من نقطهٔ اتصال ریاضیات و برنامه‌نویسی بود. هنوز درگیر تفاوت دقیق O و Θ هستم و باید با مثال‌های بیشتر تمرین کنم.",
+      "en": "As n grows, constants fade and only the order of growth remains. Big-O notation was my meeting point of mathematics and programming. I am still working through the exact difference between O and Θ and need more practice with examples."
+    },
+    "tags": ["algorithms", "complexity", "big-o"],
+    "links": ["crit-geb"]
+  },
+  {
+    "id": "prog-02",
+    "collection": "programming",
+    "maturity": "seed",
+    "status": "published",
+    "created": "2026-09-03",
+    "title": { "fa": "پایتون به‌مثابه ابزار اندیشه", "en": "Python as a Tool for Thought" },
+    "summary": {
+      "fa": "گاهی نوشتن یک اسکریپت کوتاه، مسئله را روشن‌تر از یک صفحه استدلال می‌کند.",
+      "en": "Sometimes a short script clarifies a problem better than a page of argument."
+    },
+    "body": {
+      "fa": "پایتون به من اجازه می‌دهد ایده را سریع آزمایش کنم و نتیجه را ببینم. برای من کد فقط ابزار تولید نیست؛ راهی برای فکر کردن است. وقتی مسئله را می‌نویسم، جای ابهام‌های استدلال مشخص می‌شود.",
+      "en": "Python lets me test an idea fast and see the result. For me code is not only a production tool; it is a way of thinking. When I write a problem down, the vague parts of the argument show themselves."
+    },
+    "tags": ["python", "tooling", "clarity"],
+    "links": ["crit-neovim"]
+  },
+  {
+    "id": "prog-03",
+    "collection": "programming",
+    "maturity": "seed",
+    "status": "draft",
+    "created": "2026-12-11",
+    "title": { "fa": "یادداشت خصوصی: بازنویسی پروژهٔ پایان‌ترم", "en": "Private Note: End-of-Term Project Rewrite" },
+    "summary": {
+      "fa": "طرح اولیهٔ بازنویسی پروژه با تمرکز بر ساختار ماژول‌ها.",
+      "en": "First plan for rewriting the project with a focus on module structure."
+    },
+    "body": {
+      "fa": "این یادداشت هنوز پیش‌نویس است و نباید در نمای عمومی دیده شود. هدف، جدا کردن منطق از رابط کاربری و نوشتن چند تست ساده است. بعد از تمیزکاری، نسخهٔ نهایی را منتشر می‌کنم.",
+      "en": "This note is still a draft and should stay out of the public view. The goal is to separate logic from the interface and add a few simple tests. I will publish the final version after cleanup."
+    },
+    "tags": ["private", "refactor", "project"],
+    "links": []
+  }
+]
