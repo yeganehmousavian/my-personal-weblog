@@ -1,1 +1,2 @@
-# my-personal-weblog
+# my personal weblog
+Im trying to fix it
